@@ -76,24 +76,32 @@ resume-match-ai/
 
 ## Running the Project
 
-### Backend
 
-```bash
-# Create and activate a virtual environment
+# From the project root
+
+# Create virtual environment
 python -m venv venv
 
-# Windows
+# Activate on Windows
 venv\Scripts\activate
 
 # Install dependencies
 pip install -r requirements.txt
 
+# Create a .env file in the project root
+
+DB_NAME=your_database_name
+DB_USER=your_mysql_username
+DB_PASSWORD=your_mysql_password
+DB_HOST=127.0.0.1
+DB_PORT=3306
+
 # Apply migrations
 python manage.py migrate
 
-# Start Django server
+# Start Django backend
 python manage.py runserver
-```
+
 
 ### Frontend
 
@@ -135,6 +143,15 @@ Then open the local URL shown by Vite in the terminal.
 
 ### Settings
 ![Settings](screenshots/settings.png)
+
+### Database
+- MySQL
+- Environment-based database configuration
+
+- - Django REST Framework
+- Python
+- Django
+- MySQL database integration
 
 ## Project Goal
 
